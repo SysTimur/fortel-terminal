@@ -1,0 +1,12 @@
+# Windows executable files
+*.exe
+
+# PyInstaller build folders
+build/
+dist/
+
+# PyInstaller spec files
+*.spec
+
+# Specific files
+copy.txt
