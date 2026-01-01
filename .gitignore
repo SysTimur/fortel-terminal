@@ -10,3 +10,5 @@ dist/
 
 # Specific files
 copy.txt
+data.json
+*.pyc

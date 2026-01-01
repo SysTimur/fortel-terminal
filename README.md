@@ -1,4 +1,4 @@
-# Fortel Terminal 1.0v
+# Fortel Terminal 1.0.1v Alpha!
 
 Fortel Terminal is a lightweight custom command-line environment written in **Python**.  
 It includes a set of built-in commands such as a calculator, system information display, screen clearing, and more.

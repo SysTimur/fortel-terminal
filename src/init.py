@@ -1,6 +1,16 @@
 import psutil
+import os
+import json
 
 def init():
+
+    #create data.json if not exists
+    FILE = "data.json"
+
+    if not os.path.exists(FILE):
+        with open(FILE, "w", encoding="utf-8") as f:
+            json.dump({}, f)
+    print("\nInitialization complete.\n")
 
     # Logo
     print(" ______         _       _   _______                  _             _ ")
